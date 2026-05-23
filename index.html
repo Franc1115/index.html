@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex - Franco Carson</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .pokemon-container {
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .pokemon-container img {
+            max-height: 120px;
+            width: auto;
+            image-rendering: pixelated; 
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover .pokemon-container img {
+            transform: scale(1.2);
+        }
+
+        .type-fire { background-color: #F08030 !important; }
+        .type-psychic { background-color: #F85888 !important; }
+        .type-normal { background-color: #A8A878 !important; }
+        .type-dragon { background-color: #7038F8 !important; }
+
+        .card { 
+            border: none !important; 
+            transition: all 0.3s ease; 
+        }
+        
+        .card:hover { 
+            transform: translateY(-8px); 
+        }
+
+        /* Ensuring text remains readable on colored backgrounds */
+        .card-title, label { color: white !important; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold">Pokédex</h1>
+            <p class="fs-5 text-muted">XI-A6/05/Franco Carson Tanahbrata</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm type-fire">
+                    <div class="card-body pb-0">
+                        <h5 class="card-title fw-bold">Ninetales</h5>
+                    </div>
+                    <div class="pokemon-container">
+                        <a href="https://pokemondb.net/pokedex/ninetales">
+                            <img src="https://img.pokemondb.net/sprites/black-white/anim/shiny/ninetales.gif" alt="Ninetales">
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <label class="small mb-1 fw-medium">Health</label>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-warning" style="width: 45%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm type-psychic">
+                    <div class="card-body pb-0">
+                        <h5 class="card-title fw-bold">Mr Mime</h5>
+                    </div>
+                    <div class="pokemon-container">
+                        <a href="https://pokemondb.net/pokedex/mr-mime">
+                            <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/mr-mime.gif" alt="Mr. Mime">
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <label class="small mb-1 fw-medium">Health</label>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-danger" style="width: 25%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm type-normal">
+                    <div class="card-body pb-0">
+                        <h5 class="card-title fw-bold">Snorlax</h5>
+                    </div>
+                    <div class="pokemon-container">
+                        <a href="https://pokemondb.net/pokedex/snorlax">
+                            <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/snorlax.gif" alt="Snorlax">
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <label class="small mb-1 fw-medium">Health</label>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-success" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm type-dragon">
+                    <div class="card-body pb-0">
+                        <h5 class="card-title fw-bold">Goodra</h5>
+                    </div>
+                    <div class="pokemon-container">
+                        <a href="https://pokemondb.net/pokedex/goodra">
+                            <img src="https://img.pokemondb.net/sprites/sword-shield/normal/goodra.png" alt="Goodra">
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <label class="small mb-1 fw-medium">Health</label>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-success" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm type-dragon">
+                    <div class="card-body pb-0">
+                        <h5 class="card-title fw-bold">Dragapult</h5>
+                    </div>
+                    <div class="pokemon-container">
+                        <a href="https://pokemondb.net/pokedex/dragapult">
+                            <img src="https://img.pokemondb.net/sprites/sword-shield/normal/dragapult.png" alt="Dragapult">
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <label class="small mb-1 fw-medium">Health</label>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-danger" style="width: 15%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
